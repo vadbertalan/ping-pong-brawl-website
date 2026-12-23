@@ -1,0 +1,18 @@
+# Ping Pong Brawl website
+
+The promo page (`/`) and privacy policy (`/privacy/`) of the mobile game Ping Pong Brawl.
+
+    npm install
+    npm run build                              # writes dist/
+    python3 -m http.server -d dist 8000        # then open http://localhost:8000
+
+- **Privacy policy:** `content/privacy-policy.md`, a copy of the text in the game's repository. Change both together. A preview build highlights `[BLANKS]`; the build that publishes (`npm run check`) fails until they are filled in.
+- **Store links and contact:** set them in `site.json`. While both store links are empty, the page says "Coming soon to iPhone and Android". `url` is the public address, used for link previews.
+- **Playable table:** `src/game.js`, a small canvas demo. It isn't the real game.
+- **No trackers:** no cookies, analytics or files from other sites.
+
+## Publishing
+
+Every push to `main` builds the site, and publishes it once GitHub Pages is on (Settings > Pages > Source: **GitHub Actions**). After switching it on, run the Website workflow once by hand.
+
+The game's name, logo, characters and other art are not licensed for reuse. The fonts (Fredoka and Nunito) are under the SIL Open Font License, included in `src/fonts`.

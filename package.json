@@ -1,0 +1,12 @@
+{
+  "name": "ping-pong-brawl-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --strict"
+  },
+  "dependencies": {
+    "marked": "18.4.2"
+  }
+}

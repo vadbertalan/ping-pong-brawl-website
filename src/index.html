@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ping Pong Brawl</title>
+<meta name="description" content="Swipe to smash. Aim every ball. Clear the room. A table tennis action game for iPhone and Android.">
+<meta name="theme-color" content="#1c449a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ping Pong Brawl">
+<meta property="og:description" content="Swipe to smash. Aim every ball. Clear the room.">
+{{social}}
+<link rel="icon" href="img/icon-48.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/fredoka-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/smash.webp" as="image">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="stage" id="top">
+  <canvas id="table" tabindex="0" role="img" aria-label="A playable table: tap or click to smash a ball at the invaders. With a keyboard, use the left and right arrows to aim and space to smash."></canvas>
+  <nav aria-label="Main">
+    <a href="#skills">Skills</a>
+    <a href="#worlds">Worlds</a>
+    <a href="#heroes">Heroes</a>
+    <a href="#families">Families</a>
+  </nav>
+  <div class="title">
+    <h1><img src="img/logo.webp" width="1000" height="458" alt="Ping Pong Brawl"></h1>
+    <p>Swipe to smash. Aim every ball. Clear the room.</p>
+  </div>
+  <div class="hud" aria-hidden="true">
+    <span class="pill" id="balls"></span>
+    <span class="pill" id="score"></span>
+  </div>
+  <button class="sound" id="sound" type="button" aria-pressed="false" aria-label="Sound">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12h5l7-6v20l-7-6H5z"/><path class="on" d="M21 11q4 5 0 10M24 7q8 9 0 18"/><path class="off" d="m21 12 8 8m0-8-8 8"/></svg>
+  </button>
+  <p class="hint" id="hint">Go on, tap the table</p>
+  <div class="draft" id="draft" hidden>
+    <h2>Pick a skill</h2>
+    <div id="cards"></div>
+  </div>
+  <div class="store">{{store}}</div>
+</header>
+
+<main>
+<section class="skills" id="skills">
+  <div class="wrap">
+    <h2>You carry a handful of balls. Make each one count.</h2>
+    <p class="lead">The hero never shoots on their own. You choose where every smash goes, and every smash costs a ball. Clear rooms, level up and pick skills until one ball does the work of ten.</p>
+  </div>
+  <div class="rally" id="rally">
+    <svg aria-hidden="true"><path/></svg>
+    <ul>
+      <li><img src="img/skill-double-shot.webp" width="192" height="192" alt="" loading="lazy"><h3>Double Shot</h3><p>Two balls for every smash.</p></li>
+      <li><img src="img/skill-bouncy.webp" width="192" height="192" alt="" loading="lazy"><h3>Bouncy</h3><p>Ricochets from one invader to the next.</p></li>
+      <li><img src="img/skill-laser-ball.webp" width="192" height="192" alt="" loading="lazy"><h3>Laser Ball</h3><p>Goes straight through the whole line.</p></li>
+      <li><img src="img/skill-splitter.webp" width="192" height="192" alt="" loading="lazy"><h3>Splitter</h3><p>First knockout turns one ball into three.</p></li>
+      <li><img src="img/skill-backspin.webp" width="192" height="192" alt="" loading="lazy"><h3>Backspin</h3><p>Sometimes the ball comes back to you.</p></li>
+      <li><img src="img/skill-ball-magnet.webp" width="192" height="192" alt="" loading="lazy"><h3>Ball Magnet</h3><p>Loose balls roll to your feet.</p></li>
+      <li><img src="img/skill-deep-pockets.webp" width="192" height="192" alt="" loading="lazy"><h3>Deep Pockets</h3><p>Six more balls in every room.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="worlds" id="worlds">
+  <div class="wrap">
+    <h2>It starts in the school gym</h2>
+    <p class="lead">Then it gets weird. Five worlds, each with its own invaders, its own tricks and a boss who fills the room.</p>
+  </div>
+  <div class="panels" tabindex="0" role="group" aria-label="The five worlds">
+    <article class="gym"><img src="img/boss-flip-table.webp" width="900" height="900" alt="A green table standing on its side with angry eyes and a net for a mouth" loading="lazy"><div><h3>School Gym</h3><p>The Flip Table charges, spins and slams. Aim for the face.</p></div></article>
+    <article class="lab"><img src="img/boss-big-beaker.webp" width="900" height="900" alt="A giant scowling beaker of green liquid with a cork crown" loading="lazy"><div><h3>Chemistry Lab</h3><p>Slime pools swallow lost balls. Big Beaker is brewing more.</p></div></article>
+    <article class="cafe"><img src="img/boss-lunch.webp" width="900" height="900" alt="A steel lunch counter with furious eyes and three serving chutes" loading="lazy"><div><h3>Cafeteria</h3><p>Conveyor belts carry you to the Mega Lunch Machine. It serves trouble.</p></div></article>
+    <article class="pc"><img src="img/boss-printer.webp" width="900" height="900" alt="An angry printer with a big red stamp on top" loading="lazy"><div><h3>Computer Lab</h3><p>Hop through portals to get behind The Printer before it stamps you flat.</p></div></article>
+    <article class="snow"><img src="img/boss-frosty.webp" width="900" height="900" alt="A towering snowman with a top hat, red scarf and glowing antenna" loading="lazy"><div><h3>Snow Day</h3><p>The yard is an ice rink and Frosty the Giant has very good aim.</p></div></article>
+  </div>
+</section>
+
+<section class="foes">
+  <div class="wrap">
+    <h2>Meet the Paddleverse</h2>
+    <p class="lead">Their UFOs beamed down balls, paddles and one very shy router. Whatever they zapped turns back to normal when you beat it, and the pets run home happy.</p>
+  </div>
+  <div class="parade"><div id="parade"></div></div>
+</section>
+
+<section class="heroes" id="heroes">
+  <div class="wrap">
+    <h2>Who picks up the racket?</h2>
+    <ul>
+      <li><img src="img/hero-zuri.webp" width="900" height="1200" alt="Zuri, a girl with big curly hair in two puffs and a teal kit, racket raised" loading="lazy"><h3>Zuri</h3><p>Picks her first skill before the first room.</p></li>
+      <li><img src="img/hero-rookie.webp" width="900" height="1200" alt="Rookie, a kid with an orange headband and a blue kit, racket raised" loading="lazy"><h3>Rookie</h3><p>First day, no fear. Yours from the start.</p></li>
+      <li><img src="img/hero-orbi.webp" width="900" height="1200" alt="Orbi, a smiling lilac alien with two antennae, racket raised" loading="lazy"><h3>Orbi</h3><p>Switched sides. Every ball bounces once more.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="families" id="families">
+  <div class="wrap">
+    <img src="img/coach.webp" width="527" height="908" alt="The Coach, with a whistle and a clipboard, waving" loading="lazy">
+    <div>
+      <h2>Fair play, says the Coach</h2>
+      <dl>
+        <div><dt>No forced ads</dt><dd>An ad plays only if you tap to watch one for a reward.</dd></div>
+        <div><dt>No paid loot boxes</dt><dd>You always see exactly what you are buying.</dd></div>
+        <div><dt>No sign-up</dt><dd>Open the game and play. We never ask for a name or an email.</dd></div>
+        <div><dt>No streaks to lose</dt><dd>Miss a day and your next daily reward simply waits.</dd></div>
+      </dl>
+      <p>Ping Pong Brawl is free to play, with optional purchases. Players who say they are 12 or under are never shown packs for real money. <a href="privacy/">Read the privacy policy</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="img/logo.webp" width="1000" height="458" alt="Ping Pong Brawl" loading="lazy">
+  <div class="store">{{store}}</div>
+  <p class="links"><a href="#top">Smash some more</a> <a href="privacy/">Privacy policy</a> {{contact}}</p>
+  <p>© {{year}} Ping Pong Brawl</p>
+</footer>
+<script src="game.js"></script>
+</body>
+</html>

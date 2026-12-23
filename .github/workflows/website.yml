@@ -1,0 +1,45 @@
+# Builds the website and publishes it to GitHub Pages.
+# Nothing is published until Pages is switched on for this repository
+# (Settings > Pages > Source: GitHub Actions). See README.md.
+name: Website
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # publishing uses the strict build, which stops while the privacy policy has [BLANKS]
+      - run: npm run ${{ github.ref == 'refs/heads/main' && github.event.repository.has_pages && 'check' || 'build' }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event.repository.has_pages
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
