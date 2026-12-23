@@ -1,8 +1,8 @@
 # Privacy Policy – Ping Pong Brawl
 
-**Last updated:** [DATE]
+**Last updated:** 24 December 2026
 
-This policy explains what information the mobile game Ping Pong Brawl ("the game") collects, why, and what choices you have. The game is made by **[DEVELOPER LEGAL NAME]**, [COUNTRY] ("we", "us"), who is responsible for your information. Contact: **[SUPPORT EMAIL]**.
+This policy explains what information the mobile game Ping Pong Brawl ("the game") collects, why, and what choices you have. The game is made by **Bertalan Vad**, Romania ("we", "us"), who is responsible for your information. Contact: **pingpongbrawl@bwild.dev**.
 
 ## 1. The short version
 
@@ -18,13 +18,13 @@ This policy explains what information the mobile game Ping Pong Brawl ("the game
 
 **Your age group.** The first time you play, the game asks if you are 12 or under, 13 to 15, or 16 or over. We do not ask for your date of birth. Your answer is saved with your game progress and decides which of the features below are switched on. Until you answer, the game treats you as 12 or under.
 
-**Game progress.** Your progress, currency, items, settings and a record of completed purchases are saved on your device. We have no server of our own and do not receive this save. If you are signed in to Game Center (iPhone and iPad) or Google Play Games (Android), a copy is kept in your own iCloud or Google account so you can continue on another device. Apple or Google stores that copy under its own privacy policy.
+**Game progress.** Your progress, currency, items, settings, your app store's currency and a record of completed purchases are saved on your device. We have no server of our own and do not receive this save. If you are signed in to Game Center (iPhone and iPad) or Google Play Games (Android), a copy is kept in your own iCloud or Google account so you can continue on another device. Apple or Google stores that copy under its own privacy policy.
 
 **Purchases.** Apple or Google processes every payment. The game receives the product you bought and a transaction ID, so it can give you the item once. We do not receive your name, card number or billing address. The purchase software in the game, Unity In-App Purchasing, sends Unity the purchase details, device and app identifiers, technical details such as device model, system version and language, and your approximate location (country). It does not start if you answered 12 or under.
 
 **Ads.** Ads come from Google AdMob. To load and show them, count views and prevent fraud, Google receives your IP address (which can show your approximate location), device and app identifiers, how you interact with ads, and technical and performance information about the device and app. Ads are loaded in the background so they are ready when you want one. Every ad request asks for non-personalised ads. If you answered 12 or under, or have not answered yet, requests are also marked as coming from a child. The game does not use the Android advertising ID and does not ask for permission to track you on iPhone. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
-**Play statistics (13 and over only).** We use Mixpanel to understand how the game is played: when it is opened, which screens and tutorial steps are seen, how runs go and which skills and gear are used, how currency and energy are earned and spent, which ads are watched for a reward, and which packs are chosen or bought, at what price and in which currency. These events carry a random ID created for this installation, whether you play on iPhone or Android, the app version and the screen orientation. They do not contain your name, email, age group, device model, advertising ID or transaction ID. Mixpanel's servers receive your IP address when events are sent, but we do not use it to work out where you are. The statistics are stored in the European Union. Nothing is sent before you answer the age question, or if you answered 12 or under.
+**Play statistics (13 and over only).** We use Mixpanel to understand how the game is played: when it is opened and left, for how long it is played, which screens and tutorial steps are seen, how runs go and which skills and gear are used, how currency and energy are earned and spent, which ads are offered and watched for a reward, Google's estimate of what each watched ad earned us, and which packs are chosen or bought, at what price and in which currency. These events carry a random ID created for this installation, whether you play on iPhone or Android, the app version, the screen orientation, your app store's currency and where the game was installed from (App Store, TestFlight or Google Play). They do not contain your name, email, age group, device model, advertising ID or transaction ID. Mixpanel's servers receive your IP address when events are sent, but we do not use it to work out where you are. The statistics are stored in the European Union. Nothing is sent before you answer the age question, or if you answered 12 or under.
 
 **Crash and error reports (13 and over only).** We use Sentry to find and fix problems. When the game crashes or something goes wrong, such as a save that cannot be read, a room that cannot be finished or an ad that does not load, a report is sent. It says what failed and where in the game, with recent technical log lines, the app version and device details such as model, system version, memory, language and time zone. Sentry is also told when the game starts and ends, so we can see how often it runs without a crash. This information carries app and device identifiers: a random ID created for this installation and, on iPhone and iPad, a code made from an ID that Apple gives our apps on your device. It does not contain your name, email, age group, advertising ID or payment details. Sentry's servers receive your IP address when the report is sent, but we have set Sentry not to store it. The reports are stored in the European Union. Nothing is sent before you answer the age question, or if you answered 12 or under.
 
@@ -70,7 +70,7 @@ Ping Pong Brawl is made for a general audience, and we know some younger players
 
 To show ads, Google still receives the limited technical information described in section 2, such as the IP address. The game has no chat, public profiles or content shared between players.
 
-If you are a parent or guardian and have a question, think your child gave the wrong age, or want us to delete information about your child, email **[SUPPORT EMAIL]**. You can also block purchases in the device settings (iPhone: Screen Time › Content & Privacy Restrictions; Android: Google Play › Settings).
+If you are a parent or guardian and have a question, think your child gave the wrong age, or want us to delete information about your child, email **pingpongbrawl@bwild.dev**. You can also block purchases in the device settings (iPhone: Screen Time › Content & Privacy Restrictions; Android: Google Play › Settings).
 
 ## 6. How long it is kept
 
@@ -87,7 +87,7 @@ If you are a parent or guardian and have a question, think your child gave the w
 - **Avoid ads:** do not choose "Watch ad". The game works without them.
 - **Delete your progress:** delete the game, then remove its saved data from iCloud or Google Play Games in your account settings.
 
-Depending on where you live, for example under privacy law in the EU, UK, Canada, Australia, New Zealand, the Philippines or California, you may have the right to see, correct, delete or receive a copy of your information, to object to how it is used, or to withdraw consent. Email **[SUPPORT EMAIL]** and we will reply within 30 days. We will not treat you differently for using these rights.
+Depending on where you live, for example under privacy law in the EU, UK, Canada, Australia, New Zealand, the Philippines or California, you may have the right to see, correct, delete or receive a copy of your information, to object to how it is used, or to withdraw consent. Email **pingpongbrawl@bwild.dev** and we will reply within 30 days. We will not treat you differently for using these rights.
 
 Because we do not know who you are, we may ask for details that help us find your information, such as a store receipt. We may not be able to find play statistics or crash reports, because they are stored only under a random ID. You can also complain to the data protection authority where you live.
 
@@ -105,5 +105,5 @@ If we change this policy, we will update the date at the top. We will tell you i
 
 ## 11. Contact
 
-[DEVELOPER LEGAL NAME], [COUNTRY]
-**[SUPPORT EMAIL]**
+Bertalan Vad, Romania
+**pingpongbrawl@bwild.dev**
