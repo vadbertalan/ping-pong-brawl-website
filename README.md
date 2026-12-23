@@ -10,8 +10,11 @@ The promo page (`/`) and privacy policy (`/privacy/`) of the mobile game Ping Po
 - **Store links and contact:** set them in `site.json`. While both store links are empty, the page says "Coming soon to iPhone and Android". `url` is the public address, used for link previews.
 - **Playable table:** `src/game.js`, a small canvas demo. It isn't the real game.
 - **No trackers:** no cookies, analytics or files from other sites.
+- **`src/app-ads.txt`:** tells ad buyers that AdMob may sell the game's ads. It has to stay at the root of the address, and must match the line shown in AdMob.
 
 ## Publishing
+
+The address is `https://pingpongbrawl.bwild.dev/`: set as the custom domain in Settings > Pages, with a DNS `CNAME` record from `pingpongbrawl` to `vadbertalan.github.io`.
 
 Every push to `main` builds the site, and publishes it once GitHub Pages is on (Settings > Pages > Source: **GitHub Actions**). After switching it on, run the Website workflow once by hand.
 

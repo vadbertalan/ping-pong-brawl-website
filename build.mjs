@@ -61,6 +61,8 @@ const values = {
   toc: toc.join('\n'),
   year: new Date().getUTCFullYear(),
   contact: site.supportEmail ? `<a href="mailto:${esc(site.supportEmail)}">Contact</a>` : '',
+  canonical: site.url ? `<link rel="canonical" href="${esc(base)}">` : '',
+  canonicalPrivacy: site.url ? `<link rel="canonical" href="${esc(base)}privacy/">` : '',
   // link previews need full addresses, so they are left out until site.json has the url
   social: site.url
     ? `<meta property="og:url" content="${esc(base)}">\n<meta property="og:image" content="${esc(base)}img/share.jpg">\n<meta name="twitter:card" content="summary_large_image">`
@@ -77,7 +79,7 @@ const page = (from, to) => {
 
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });
-for (const d of ['img', 'fonts', 'sound', 'site.css', 'game.js']) cpSync(join(src, d), join(dist, d), { recursive: true });
+for (const d of ['img', 'fonts', 'sound', 'site.css', 'game.js', 'app-ads.txt']) cpSync(join(src, d), join(dist, d), { recursive: true });
 page('index.html', 'index.html');
 page('privacy.html', 'privacy/index.html');
 page('404.html', '404.html');
