@@ -78,7 +78,7 @@ const page = (from, to, own = {}) => {
   const html = readFileSync(join(src, from), 'utf8').replace(/\{\{(\w+)\}\}/g, (tag, k) => {
     if (!(k in all)) throw new Error(`${from}: unknown value ${tag}`);
     return all[k];
-  });
+  }).replace(/<a (?=[^>]*href="https?:)(?![^>]*target=)/g, '<a target="_blank" rel="noopener" '); // other sites open in a new tab
   mkdirSync(dirname(join(dist, to)), { recursive: true });
   writeFileSync(join(dist, to), html);
 };
