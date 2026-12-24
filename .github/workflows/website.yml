@@ -22,7 +22,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      # publishing uses the strict build, which stops while the privacy policy has [BLANKS]
+      # publishing uses the strict build, which stops while a legal text has [BLANKS]
       - run: npm run ${{ github.ref == 'refs/heads/main' && github.event.repository.has_pages && 'check' || 'build' }}
       - uses: actions/upload-pages-artifact@v5
         with:

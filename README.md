@@ -1,12 +1,12 @@
 # Ping Pong Brawl website
 
-The promo page (`/`) and privacy policy (`/privacy/`) of the mobile game Ping Pong Brawl.
+The promo page (`/`), privacy policy (`/privacy/`) and game terms (`/terms/`) of the mobile game Ping Pong Brawl.
 
     npm install
     npm run build                              # writes dist/
     python3 -m http.server -d dist 8000        # then open http://localhost:8000
 
-- **Privacy policy:** `content/privacy-policy.md`, a copy of the text in the game's repository. Change both together. A preview build highlights `[BLANKS]`; the build that publishes (`npm run check`) fails until they are filled in.
+- **Legal texts:** `content/privacy-policy.md` and `content/terms.md`, copies of the texts in the game's repository (`docs/store/`). Change both together. A preview build highlights `[BLANKS]`; the build that publishes (`npm run check`) fails until they are filled in.
 - **Store links and contact:** set them in `site.json`. While both store links are empty, the page says "Coming soon to iPhone and Android". `url` is the public address, used for link previews.
 - **Playable table:** `src/game.js`, a small canvas demo. It isn't the real game.
 - **No trackers:** no cookies, analytics or files from other sites.
