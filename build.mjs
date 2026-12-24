@@ -91,7 +91,7 @@ if (blanksLeft && strict) {
 
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });
-for (const d of ['img', 'fonts', 'sound', 'site.css', 'game.js', 'app-ads.txt']) cpSync(join(src, d), join(dist, d), { recursive: true });
+for (const d of ['img', 'fonts', 'sound', 'site.css', 'game.js', 'scroll.js', 'app-ads.txt']) cpSync(join(src, d), join(dist, d), { recursive: true });
 page('index.html', 'index.html');
 for (const [path, own] of legalPages) page('legal.html', `${path}/index.html`, own);
 page('404.html', '404.html');

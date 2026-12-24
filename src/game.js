@@ -28,6 +28,7 @@ function drawPath() {
   d += wide ? `L${box.width + 40} ${p.at(-1)[1] - 160}` : '';
   rally.querySelector('path').setAttribute('d', d);
 }
+drawPath();
 const pathWatch = new ResizeObserver(drawPath);
 pathWatch.observe(rally);
 
