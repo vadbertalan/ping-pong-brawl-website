@@ -118,7 +118,7 @@ a{color:inherit}
 
 /* ---------- invader parade ---------- */
 .foes{background:var(--red);color:#fff;padding-block:clamp(64px,8vw,120px) clamp(40px,5vw,72px);overflow:clip}
-.parade{margin-top:40px;overflow:hidden}
+.parade{margin-top:8px;padding-top:32px;overflow:hidden} /* the padding is headroom for the hop */
 .parade>div{display:flex;width:max-content;animation:march 60s linear infinite}
 .parade:hover>div{animation-play-state:paused}
 .parade ul{display:flex;align-items:flex-end}
