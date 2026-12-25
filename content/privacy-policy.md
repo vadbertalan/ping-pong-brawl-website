@@ -1,6 +1,6 @@
 # Privacy Policy – Ping Pong Brawl
 
-**Last updated:** 24 December 2026
+**Last updated:** 25 December 2026
 
 This policy explains what information the mobile game Ping Pong Brawl ("the game") collects, why, and what choices you have. The game is made by **Bertalan Vad**, Romania ("we", "us"), who is responsible for your information. Contact: **pingpongbrawl@bwild.dev**.
 
@@ -10,7 +10,7 @@ This policy explains what information the mobile game Ping Pong Brawl ("the game
 - Your progress is saved on your device. If you are signed in to Game Center or Google Play Games, a copy is kept in your own cloud account.
 - Apple or Google handles all payments. We never see your card details.
 - Ads play only when you choose to watch one for a reward. They are never personalised.
-- If you are 13 or over, we collect crash reports and statistics about how the game is played. You can turn the statistics off in Settings.
+- If you are 13 or over, we collect crash reports and statistics about how the game is played. You can turn the statistics off in Settings, under Privacy.
 - If you tell us you are 12 or under, we collect neither, and we do not show packs for real money.
 - We do not sell your information or track you across other companies' apps and websites.
 
@@ -83,7 +83,7 @@ If you are a parent or guardian and have a question, think your child gave the w
 
 ## 7. Your choices and rights
 
-- **Turn off play statistics:** in the game, open Settings and switch off "Play statistics". This also deletes the random ID and any statistics not sent yet from your device. Statistics already sent stay with Mixpanel under the old ID until they expire.
+- **Turn off play statistics:** in the game, open Settings, then Privacy, and switch off "Play statistics". This also deletes the random ID and any statistics not sent yet from your device. The game then sends one last message, so we can count how often this happens. It contains only the time, whether you play on iPhone or Android, the app version and where the game was installed from. Its random ID is new and used only for that message, so we cannot link it to your earlier statistics. Statistics already sent stay with Mixpanel under the old ID until they expire.
 - **Avoid ads:** do not choose "Watch ad". The game works without them.
 - **Delete your progress:** delete the game, then remove its saved data from iCloud or Google Play Games in your account settings.
 
