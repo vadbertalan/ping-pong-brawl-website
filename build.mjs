@@ -60,9 +60,10 @@ function legal({ file, path, title, about }) {
 
 // ---- values used in the pages as {{name}} ----
 const store = [
-  site.appStoreUrl && `<a class="btn gold" href="${esc(site.appStoreUrl)}">Get it on iPhone</a>`,
+  site.appStoreUrl && `<a class="btn gold" href="${esc(site.appStoreUrl)}">Get it on the App Store</a>`,
   site.googlePlayUrl && `<a class="btn gold" href="${esc(site.googlePlayUrl)}">Get it on Android</a>`,
-].filter(Boolean).join('\n') || '<p class="soon">Coming soon to iPhone and Android</p>';
+  !site.googlePlayUrl && `<p class="soon">${site.appStoreUrl ? 'Android soon' : 'Coming soon to iPhone and Android'}</p>`,
+].filter(Boolean).join('\n');
 const values = {
   store,
   year: new Date().getUTCFullYear(),

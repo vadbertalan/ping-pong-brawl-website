@@ -7,7 +7,7 @@ The promo page (`/`), privacy policy (`/privacy/`) and game terms (`/terms/`) of
     python3 -m http.server -d dist 8000        # then open http://localhost:8000
 
 - **Legal texts:** `content/privacy-policy.md` and `content/terms.md`, copies of the texts in the game's repository (`docs/store/`). Change both together. A preview build highlights `[BLANKS]`; the build that publishes (`npm run check`) fails until they are filled in.
-- **Store links and contact:** set them in `site.json`. While both store links are empty, the page says "Coming soon to iPhone and Android". `url` is the public address, used for link previews.
+- **Store links and contact:** set them in `site.json`. A store without a link shows as coming soon. Leave the country out of the App Store link (`https://apps.apple.com/app/id…`), so everyone lands in their own store. `url` is the public address, used for link previews.
 - **Playable table:** `src/game.js`, a small canvas demo. It isn't the real game.
 - **No trackers:** no cookies, analytics or files from other sites.
 - **`src/app-ads.txt`:** tells ad buyers that AdMob may sell the game's ads. It has to stay at the root of the address, and must match the line shown in AdMob.
